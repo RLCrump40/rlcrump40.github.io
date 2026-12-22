@@ -5,9 +5,9 @@
 IT and security specialist focused on hardening cloud environments, managing identity lifecycles, and automating endpoint protection.
 
 ### Connect & Verify
-- **LinkedIn:** [https://linkedin.com]([https://linkedin.com](https://www.linkedin.com/in/raiqueslcrump/))
-- **GitHub:** [https://github.com](https://github.com)
-- **Credly:** [https://credly.com](https://credly.com)
+- **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/raiqueslcrump/)
+- **GitHub:** [https://github.com]([https://github.com](https://www.credly.com/users/raiqueslcrump))
+- **Credly:** [https://credly.com](https://www.credly.com/users/raiqueslcrump)
 
 ### Core Focus Areas
 - **Cloud & Identity:** Azure, Entra ID, M365 Admin, Intune, RBAC, Conditional Access
