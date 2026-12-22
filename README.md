@@ -6,7 +6,7 @@ IT and security specialist focused on hardening cloud environments, managing ide
 
 ### Connect & Verify
 - **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/raiqueslcrump/)
-- **GitHub:** [https://github.com]([https://github.com](https://www.credly.com/users/raiqueslcrump))
+- **GitHub:** [https://github.com](https://github.com/RLCrump40)
 - **Credly:** [https://credly.com](https://www.credly.com/users/raiqueslcrump)
 
 ### Core Focus Areas
