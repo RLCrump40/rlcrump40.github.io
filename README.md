@@ -6,7 +6,7 @@ IT and security specialist focused on hardening cloud environments, managing ide
 
 ### Connect & Verify
 - **LinkedIn:** [Raiques' LinkedIn Profile](https://www.linkedin.com/in/raiqueslcrump/)
-- **GitHub:** [Raiques' Github Profile](https://github.com/RLCrump40)
+- **GitHub:** [Raiques' GitHub Profile](https://github.com/RLCrump40)
 - **Credly:** [Raiques' Credly Profile](https://www.credly.com/users/raiqueslcrump)
 
 
